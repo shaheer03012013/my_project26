@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Landing Page</title>
+        <style>
+            body {
+                text-align: center;
+            }
+            nav {
+                background-color: aqua;
+                padding: 10px;
+            }
+            ul {
+                margin: 30px;
+                padding: 50px;
+                overflow: hidden;
+            }
+            li {
+                float: bottom;
+            }
+            li a {
+                display: block;
+            }
+            li a:hover {
+                background-color: rgb(201, 44, 5);
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <ul>
+                <li><a href="https://toytheater.com/fruitfall/">Home</a></li>
+                <li><a href="https://studio.code.org/home">About</a></li>
+                <li><a href="https://scratch.mit.edu">Contact</a></li>
+            </ul>
+        </nav>
+        <h2>Interesting Information</h2>
+        <img src="https://tse4.mm.bing.net/th/id/OIP.YIacm7ZG96HdNjR1A9rsIwHaFT?pid=Api&P=0&h=180" alt="Tiger" width="300" height="200">
+        <button onclick="tiger()">Read More!</button>
+        <p id="tiger info"></p>
+        <img src="data:image/png;base64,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" alt="Book" width="300" height="200">
+        <button onclick="book()">Read More!</button>
+        <p id="book info"></p>
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJcAAACUCAMAAACp1UvlAAAAb1BMVEUAAAD////u7u7t7e3+/v7v7+/s7Ozw8PD29vb6+vrz8/Orq6vFxcW3t7eCgoI/Pz/MzMzj4+MRERGIiIjc3NwYGBgqKip6enpwcHCTk5NKSkoKCgpnZ2fS0tKlpaUjIyNcXFw4ODicnJxSUlIxMTGWnBYlAAAJtUlEQVR4nO1cC3erKBAWAXlEW21sm/Q2TV///zcuAiqEQdEk3d7dzJ49p3NB+KLjfDMjkCEtHOdKKAkVoRXsKswq3d954bbkkFIE3Sg0QOHNk91wXRhXEeACh03EVbgtU7hIJ6oLVcKMwrVC3ZYc6GYU7CrmGiLCAXA4AAGGzvuWjGnhRHQilytkUTdpWrhpEfEBMn0vMde3jzA8KojmgSKBbrnX4l5juslwACTdFua29Nec4HKVEFcOzT6BKz/F1Q8gg2659JUbroW4sJbBvpQU/YSBMtqX04LdFuqMhky3HpfTTdmXozBIyaQW82pwowjhaHxOkWndFiq9Xy06mL1f1crgFvUvcBXqKgVyFO8aTymgFhy0DMrfy0M3XH8TrqKTnDjKYOpakKPQaIt3TXyA3GsBFeNXc9evggqNtaBoCwkdZu/mpEuw5/t70Ku7A6gQCUf8veSdmNuBiPpTSKhbr1yIh6Qsqu3z874uOMMgrraserF/teJS9yuKS7S7x0zL074QEK5NFsoduS4uJj6d2Y4lD3E1TwCurJ7DVfRQvLgQjy0odyI5Py7EjN95s/15Q3aO8Zr2AcK1Oe3mxIVx2pVRxesmmq/T+bYmKB6vITFcYzcZ5+0iztsuOxcubxeivg8nfFfvgcv1NIKrm+kqvE1lBc740nLs+HsWwdUNcQ0eYuQTmk/JsSbYwXX4SVxYFrsILCWf4rr3K5pvc968x2Fl2f4sXH22a26EzbfN7E5LDnRD9ccULGX9HHXX4Onn2Gfi2JtnyLd1+i1jCglaJCmnUWWd9QtzDWofQVxoHFr680zl265fpb5fVc50Pwsryx5LYf1qBFcnsF9dxUNYnvj4mCjfrweY9PeX40deQKZ1hG7Kdv5+XQwXgny8sqYSmv1VrMK1It9GoMW/qp4HCO9XO8fbc/l2UlJMEGjx+46qCehoHw7R+zWXb4vQr+agv8csf4amqLh+AohDrY9vEVzdTBfhIRWMQhb/VKPht0CRabaDcV2MH8GoJntp3JSxBGPTq+JCFXgzmO5GOTfPvn35aVygxW+FHpaJfWVDiGk+X4TLqzPhsM6k/x22eNONF68qtkF2uDQ22Ih4nUnzJLWE7CrEV6jIocfzUZuLhHl4z7hTlSd7S8IV422ZXCfPRQ2Zs7J488wr23rfcOOlU6zf8fdr820BxvHPWOe1TLz96f/pu+amPtHMRGfZJfiRbKFx9/pOYsm81o3Na6eC7AvhkhMWj7XFu7K1hQcBXpWICzvsHONt8JEcD3b2kGNesZmDgL7/FBcNeLtQuLgRy5rO36JvgaOEzsd3gqpjrJFzMm39lrdDBG6+PRYCveKhEOCPvpO6wsdYJIGsiMm3W+g3DbjUTI7/8uqFFlfU38MWvyVdXou5jNn2wxs3aeap8Xm41vMQAycuzcW8DUomo+ysxaC49a/HhSEf/13aJ3z4jsMarJ/wqPWvxgUG7Pe2uDPLNY+tmRCVwKuRhst8qmEeb6sQD4L1jKXuJuYTyGNpDJo3MLCQt0dchp0FGqnaZtUIzFz/7Lsyt7ogLZbZCym7YgAFzbQbiyBL1cjl7Ql/L8ChKt0NiymLd2UnjPMHff+jrngu+74NOp6P2nTj87WJXu4tLcBx/x1fyI8HiHo+GjvH/g/QGpFjayYUFZj10kW4wFftjptnwkFXGxcdxVIswOLBQysScHVfUbAgcBzPmb44TzStUboKnWJn2UC+/1h1xSLXvsJ82xSswcBJXa67oXrSmcLyTpGeBYFx/yfnQT0eyDsKyMc/1cbJkHKBaY3y1U754i0K847A34Ov2lfPKQtNa5Seu2JpwhwPvYFvjaUeOG5NEuOrRCEayA7uG4QncCERieMNQzVTwdSsPEudJUsGB+WCxnDFwqmNoLo/WJtYIC9CPy0p4R8vWFAnN0vEBBgw3x+IaiSIgLWJRaJenlwvS6ugl+eVSmBdmiLQA8T66skL1ZHDtYmF8lAadoZfrvcCQXVy2MfbQk74MW+dmPGYKMDxDmG+DYdTW0s9CcnzAmBEYgnG/UeVrpzwEPSSHCv7rRq0h5XyrchfqqnhG1EJD5dgUKeDME/4fIt35eOg1xdSARnOjnv5tpDhHXkvuqySn+NMI7LhOseGqHbHbZ3cJrjhc3ylQipCRWwiAVwrW6QTa9IGHqAiZgHIwNvyZPq+9He4PKpMuwT9YfU0WLezOrwtCw97xU1wAVUfLiFdsqeslzHP+l9ZwEMqeR4hfHc+niTlYqulMh/uiRNev5AQl3onh9fuq1G6wjVbwDpL3kylVJR9JfKplQXE273Hv+NSBxdNah1+peyKzrsXfVn94cAj69JMIfyT56bOtDoGTJUNN6UlpoFtSLAubVi+tX95L4lNQkRaEf4cXHoihpl4U/NaxeYdfj7EC8rxT+PqCtoNQ70C5o+U5v8Crm5BzTQuR/lRXAvq5L8Al7suDf80LndpRiTf9hec/QCuVevJf8J/rVmXdn1c6+q+N1x/ES53S5bdn8WtkobrfpAP9Z+VtKUKm27a3EWQizDfPl2KRtL8RGNEByT27wYnfd5e93071a/qH0NtQCLNt/rEzG7durREXHphzrB/yA6wCNd1+NHDxX4ZrtOV5ufjiq9LS8YF7ANbgiv8vo1Pvm9z71Nzqt0L4PN0Ki4+830bWJeW6leFM0D/TZwl4lq3Lu36uK7JQzdcvwlXGK/SRH60uLy9FzIVVzxe1TvAx9VnjpLqv2Q4QLL/Gq+R7gCX4O3L8OOCdWn/Lg/deHsZLm9dGnWVJbxdSH+AxbxdpK9LS/UTIW+LxG9vSevSTvaBJdcLHf81bF1N5u0r5tv/Tx664UrE5e7CYgS5+8BScY0DUDvAElyYOAPkvQKsS6McLeNt55qleW0Hwkw6vS7NXU+euLbkDB6qRhe/IN+WM6uIXVzreKgdcS3gR5n2sX19nLMjq3Dlol6Ma8n9einQBK4w3x62KGB+eJ8fXq7Ltx92Tb8Pf3YfGD8tWQvUlnVZ13VpRP1dHhztoP6XHChzF7ppuGi8pO4HaBCf2m82e+4Ksd/lY4r9nSfHs7CxmzlJQbpKXwDBHlUn87bt4vlht0Ur1zpnaxbX5L7y/+35Jr/uOUbr5MDZZyR63FnfItxCu5jpJqhXGteaXydP2AfmKpIu72YUCbWwoCV9H9jcuStp52wlnJdmlQuf/0Wncf0HziW7DC6w5Sxc0Xwb2L/dZ9XheWneqWh9y8x5aWDLaZ08FBFtSewwO8CUpJ6Xhhwl8bw074y123lpN1y/Edfc/m1XGRYBxgwaGMB7PWh0gGGefwAcTO1+rRWghQAAAABJRU5ErkJggg==" alt="House" width="300" height="200">
+        <button onclick="house()">Read More!</button>
+        <p id="house info"></p>
+        <script>
+            function tiger() {
+                document.getElementById("tiger info").innerHTML = "Tigers are the largest cat species in the world reaching up to 3.3 meters in length and weighing up to 670 pounds!They are recognized by their dark vertical stripes on orange-brown fur with a lighter underside.";
+            }
+            function book() {
+                document.getElementById("book info").innerHTML = "Books have been around for thousands of years. The earliest known book is the Epic of Gilgamesh, which dates back to around 2100 BC. Books have played a crucial role in presrving knowledge and culture throughout history.";
+            }
+            function house() {
+                document.getElementById("house info").innerHTML = "The concept of a house has been around for thousand of years. The earlist knoen houses date back to around 10,000 BC. Houses have evolved over time to meet the changing needs and lifestyles of people.";
+            }
+        </script>
+    </body>
+</html>
